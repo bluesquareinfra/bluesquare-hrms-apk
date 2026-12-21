@@ -1,13 +1,13 @@
 {
   "appId": "com.bluesquareinfra.hrms",
   "appName": "Blue Square HRMS",
-  "versionName": "1.0.1",
-  "versionCode": 2,
+  "versionName": "1.0.2",
+  "versionCode": 3,
   "minSdkVersion": 26,
   "targetSdkVersion": 37,
-  "apkFile": "BlueSquareHRMS-v1.0.1.apk",
-  "apkSizeBytes": 4996619,
-  "sha256": "48A992F2909C9CEBD43B31FE1F7ADFCF6002B242A7997CB864CFE8A85839091D",
+  "apkFile": "BlueSquareHRMS-v1.0.2.apk",
+  "apkSizeBytes": 4995471,
+  "sha256": "2C37AE60997D5F81A779FC27C8EFCA817FAA4F5C6B6672EAC61B12D3CA363210",
   "liveUrl": "https://mypunch.infobluesquareinfra.workers.dev",
-  "releasedAt": "2026-12-18"
+  "releasedAt": "2026-12-21"
 }
