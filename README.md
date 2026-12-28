@@ -7,13 +7,13 @@ Web updates deployed to Cloudflare automatically appear inside the app without r
 ---
 
 ## Latest Release
-- **APK File:** `BlueSquareHRMS-v1.0.3.apk`
-- **Version:** `1.0.3` (`versionCode: 4`)
+- **APK File:** `BlueSquareHRMS-v1.0.4.apk`
+- **Version:** `1.0.4` (`versionCode: 5`)
 - **Size:** `4,995,535` bytes (~4.8 MB)
 - **Android Requirement:** Android 8.0+ (`minSdkVersion` 26, `targetSdkVersion` 37)
 - **SHA-256 Checksum:**
   ```text
-  30ACA5CD57F9E59951C1F8A5A69C7C707E823CFE51AA02B35467A74A3147E369
+  170B1BDEACC910B1433F2AE30210F18FCEBA9DB554BC3D23553A878CD8ACD489
   ```
 
 ---
@@ -23,25 +23,25 @@ Before installing, you can verify the downloaded APK file has not been modified:
 
 - **Windows PowerShell:**
   ```powershell
-  Get-FileHash .\BlueSquareHRMS-v1.0.3.apk -Algorithm SHA256
+  Get-FileHash .\BlueSquareHRMS-v1.0.4.apk -Algorithm SHA256
   ```
 - **macOS / Linux / Termux:**
   ```bash
-  sha256sum BlueSquareHRMS-v1.0.3.apk
+  sha256sum BlueSquareHRMS-v1.0.4.apk
   ```
-Confirm the hash matches `30ACA5CD57F9E59951C1F8A5A69C7C707E823CFE51AA02B35467A74A3147E369`.
+Confirm the hash matches `170B1BDEACC910B1433F2AE30210F18FCEBA9DB554BC3D23553A878CD8ACD489`.
 
 ---
 
 ## Staff Installation Steps
-1. **Download the APK:** Download `BlueSquareHRMS-v1.0.3.apk` on your Android phone.
+1. **Download the APK:** Download `BlueSquareHRMS-v1.0.4.apk` on your Android phone.
 2. **Allow "Install unknown apps":**
    - Tap the downloaded file in Chrome or your Files app.
    - When Android prompts *"For your security, your phone isn't allowed to install unknown apps from this source"*, tap **Settings** and toggle **Allow from this source** ON.
    - Tap **Install**.
 3. **Google Play Protect Notice:**
    - Because this internal company APK is distributed directly outside the Google Play Store, Google Play Protect may show a prompt such as *"Play Protect doesn't recognize this app's developer"* or ask to scan before installing.
-   - Verify you downloaded `BlueSquareHRMS-v1.0.3.apk` from this official Blue Square Infra repository (and optionally check the SHA-256 checksum above), then tap **More details → Install anyway** (or **Scan & Install** if prompted).
+   - Verify you downloaded `BlueSquareHRMS-v1.0.4.apk` from this official Blue Square Infra repository (and optionally check the SHA-256 checksum above), then tap **More details → Install anyway** (or **Scan & Install** if prompted).
 4. **Permissions on First Launch:**
    - Allow **Location** (used during attendance check-in/out).
    - Allow **Notifications** (for check-in/out reminders and HR push alerts).
