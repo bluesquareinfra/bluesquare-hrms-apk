@@ -1,13 +1,15 @@
 {
   "appId": "com.bluesquareinfra.hrms",
-  "appName": "Blue Square HRMS",
-  "versionName": "1.0.5",
-  "versionCode": 6,
+  "appName": "MyPunch",
+  "versionName": "1.0.6",
+  "versionCode": 7,
   "minSdkVersion": 26,
   "targetSdkVersion": 37,
-  "apkFile": "BlueSquareHRMS-v1.0.5.apk",
-  "apkSizeBytes": 4995675,
-  "sha256": "E40D8113C3F1696D976061A1349EFF453F169C2CC9A247B51006224EA8A7FCF0",
+  "apkFile": "MyPunch-latest.apk",
+  "latestApkUrl": "https://github.com/bluesquareinfra/bluesquare-hrms-apk/raw/main/MyPunch-latest.apk",
+  "apkSizeBytes": 4995755,
+  "sha256": "C3D90A3B306557951A8358816011E319B8F5D27F2068F992BBF3F6ACD915DCEC",
   "liveUrl": "https://mypunch.infobluesquareinfra.workers.dev",
+  "releaseNotes": "Added in-app one-tap Update Now, mobile Settings under More, background live location notification, and MyPunch branding.",
   "releasedAt": "2026-12-29"
 }
